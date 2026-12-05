@@ -25,7 +25,7 @@ A hands-free, on-device voice AI that guides technicians through high-risk repai
 
 
 🏆**Won 3rd place** in [Raise Summit Hackathon 2026](https://www.raisesummit.com/), Google Deepmind Track.
-Also got shortlisted for **pitching** our project in Paris next year to investors and audience!!
+Also one of only 4 teams shortlisted to pitch to investors at RAISE Summit 2027 in Paris!!
 
 </td>
 </tr>
