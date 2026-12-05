@@ -1,8 +1,10 @@
-# Hello there 👋
+# Hi, I'm Abhijith 👋
 
-I’m an ML Engineer interested in building intelligent systems that can **perceive, reason, and interact with us**.
+I build AI systems that **perceive, reason, and act**, and the evaluations that show whether they really do.
 
-My interests sit at the intersection of **ML engineering, DL, CV, AI agents and Physics**. I’m open to ML Engineer roles and research collaborations.
+I've done my undergrad in *Engineering Physics at IIT Roorkee* and now work as an *AI Engineer at Turing*, working on multimodal document-processing pipelines, RL environments and evaluations for LLM agents. My work spans **computer vision, vision-language models, agents and RL, and scientific computing**.
+
+Open to research collaborations and ML roles.
 
 <!--
 [Website](YOUR_URL) · [Résumé](YOUR_URL) · [LinkedIn](YOUR_URL) ·
@@ -70,10 +72,10 @@ I’m currently exploring:
 
 ## Technical toolkit
 
-- **Languages:** Python, C++, SQL
-- **ML:** PyTorch, scikit-learn, Hugging Face, LangChain, TRL
-- **Engineering:** FastAPI, Docker, Linux, Git/GitHub
-- **Scientific computing:** NumPy, SciPy, Matplotlib, Matlab, Qiskit
+- **Languages:** Python, C++, TypeScript, JavaScript, SQL
+- **ML:** PyTorch, TRL, OpenEnv, scikit-learn, Hugging Face, LangChain
+- **Engineering:** FastAPI, Docker, Linux, Git/GitHub, GCP, Palantir Foundry
+- **Scientific computing:** NumPy, SciPy, MATLAB, Qiskit, GEANT4
 <!--
 ## Research and experiments
 
