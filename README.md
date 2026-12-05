@@ -16,7 +16,7 @@ Open to research collaborations and ML roles.
 
 - **Who Bears the Error? Auditing Language-Model Agents in a Simulated Ad-Fraud Review Environment**<br>
   *Multi-agent systems · AI accountability* · ACM FAccT 2027 (under review) · [Environment](https://github.com/Abhijithreddydasari/CounterFeint)<br>
-  Measured how sensitive LLM-agent evaluation is to unreviewed-case policies and prompt rewording in an ad-fraud review environment.
+  Measured how sensitive LLM-agent evaluation is to unreviewed-case policies and prompt rewording in an ad-fraud environment.
   
 - **What Changes During SVG Fine-Tuning? Separating Visual Discrimination from Executable Generation**<br>
   *Computer vision · VLM post-training* · Sole author · 2026 · [Paper & code](https://github.com/Abhijithreddydasari/svg-finetuning-dynamics)<br>
@@ -24,7 +24,7 @@ Open to research collaborations and ML roles.
 
 - **Quantum Adiabatic Evolution with Maximally Commuting Hamiltonians**<br>
   *Quantum computing · Computational physics* · B.Tech thesis, IIT Roorkee <br>
-  Estimated ground-state energies of H₂, LiH, and BeH₂ molecules from a greedily approximated initial Hamiltonian with qubit mappings.
+  Estimated ground-state energies of H₂, LiH, and BeH₂ from a greedily approximated initial Hamiltonian with qubit mappings.
 
 - **Monte Carlo Study of True Coincidence Summing**<br>
   *Computational nuclear physics · Monte Carlo simulation* <br>
