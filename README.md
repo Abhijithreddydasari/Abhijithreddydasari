@@ -34,13 +34,12 @@ Also one of only 4 teams shortlisted to pitch to investors at RAISE Summit 2027 
 <td width="50%" valign="top">
 
 ### [Y](https://github.com/Abhijithreddydasari/Y)
-🔧Build in progress!
 
-A multimodal tutor that reads a learner’s whiteboard, checks their understanding, and adapts future lessons from validated evidence.
+A multimodal AI tutor that reads your handwriting, hears your questions, and teaches on a shared whiteboard. [**Ask Y**](https://ask-y-event.vercel.app/)
 
-- **Built:** A Next.js/FastAPI application combining GPT-5.6 vision and grading with a separate 9.43M-parameter learner adapter
-- **Result:** Working end-to-end prototype with evidence-gated adaptation, rollback protection, local Gemma fallback, and Kokoro narration.
-- **Stack:** PyTorch, FastAPI, Next.js, TypeScript, Excalidraw, Modal
+- **Built:** Pen, voice and text input with a Beta-Bernoulli learner model that remembers misconceptions across sessions and uses **GEPA for self-learning** to evolve the tutor's teaching policy
+- **Result:** Lessons stream onto the board in 1.89 s (p50), validating every tool call with teaching-style improvements acorss session
+- **Stack:** FastAPI, Next.js, TypeScript, Excalidraw, Meta Muse Spark (vision, voice, image), Modal, Vercel
 
 </td>
 <td width="50%" valign="top">
